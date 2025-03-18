@@ -22,9 +22,12 @@ Al salir del veterinario acude con un vecino que le presta una computadora para 
 
 - [4. Características principales](#4-Características_principales)
 
-Dulce puede moverse en un mundo bidimensional llamado el pueblo de Alabao, en este mundo hay casas y lugares a los que puedes entrar para obtener información
+Dulce puede moverse en un mundo bidimensional llamado el pueblo de Alabao, en este mundo hay casas y lugares a los que puedes entrar para obtener información.
+
 Dulce puede interactuar con los habitantes del pueblo quienes le darán valiosa información si sabe ser atenta.
-Dulce puede interactuar con las computadoras que hay escondidas por el pueblo, mientras haya electricidad y tenga las contraseñas correctas
+
+Dulce puede interactuar con las computadoras que hay escondidas por el pueblo, mientras haya electricidad y tenga las contraseñas correctas.
+
 Dulce puede obtener objetos como llaves o discos que podrán ser programados por medio de una computadora
 
 - [5. Características secundarias](#5-Características_secundarias)
@@ -32,13 +35,18 @@ La toma de decisiones afectarán la historia del juego de manera irreversible
 
 - [6. Mecánica](#6-Mecánica)
  
-Dulce puede moverse en un plano bidimensional en 8 direcciones
-Cuando Dulce se aproxima a un personaje puede interactuar con el
+Dulce puede moverse en un plano bidimensional en 8 direcciones.
+
+Cuando Dulce se aproxima a un personaje puede interactuar con el.
+
 Cuando Dulce se aproxima a una computadora puede interactuar con ella para programarla y ejecutar el programa. 
 
 - [7. Flujo del Juego](#7-Flujo_del_Juego)
 - [8. Economía](#8-Economía)
 - [9. Condiciones de Victoria](#9-Condiciones_de_Victoria)
+
+El juego finaliza cuando se completan todos los desafíos de programación mientras se desarrolla la historia.
+
 - [10. Interfaz de usuario](#10-Interfaz_de_usuario)
 
 ## 1. Título
