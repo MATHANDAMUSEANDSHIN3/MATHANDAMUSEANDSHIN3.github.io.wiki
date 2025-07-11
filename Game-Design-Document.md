@@ -41,7 +41,34 @@ Cuando Dulce se aproxima a un personaje puede interactuar con el.
 
 Cuando Dulce se aproxima a una computadora puede interactuar con ella para programarla y ejecutar el programa. 
 
+Cuando Dulce se aproxima a un objeto puede tomarlo para agregarlo a su inventario.
+
 - [7. Flujo del Juego](#7-Flujo_del_Juego)
+
+Existen dos facetas dentro del juego:
+
+a) El escenario donde Dulce puede caminar e interactuar con los objetos:
+
+* La protagonista quedara inactiva (idle) mientras no se ejecute ninguna acción.
+
+* La protagonista podrá desplazarse por la pantalla utilizando las teclas con un rango de 8 direcciones, ya sea corriendo o caminando.
+
+* Cuando la protagonista se encuentre con un objeto de tipo informativo podrá interactuar con el para obtener información, es el caso de los personajes para hablar con ellos o en el caso de elementos que no se pueden agregar al inventario y que poseen información como anuncios, notas, etc.
+
+* Cuando la protagonista se encuentre con un objeto de tipo inventario, podrá tomar ese objeto para guardarlo a su inventario.
+
+* Cuando la protagonista se encuentre con un objeto de tipo computadora podrá ingresar a ella, lo que habilitará acciones sobre la misma.
+
+<img width="900" height="525" alt="image" src="https://github.com/user-attachments/assets/1407e735-6e50-4741-bcaf-b458b76af29e" />
+
+b) El escenario donde Dulce entra a su inventario:
+
+<img width="900" height="525" alt="image" src="https://github.com/user-attachments/assets/514aa39a-0f3b-433c-9cf5-044d0647a648" />
+
+c) El escenario donde Dulce entra a programar:
+
+<img width="900" height="525" alt="image" src="https://github.com/user-attachments/assets/dfb18dc6-80e9-4f1e-a541-f649e596ab5b" />
+
 - [8. Economía](#8-Economía)
 - [9. Condiciones de Victoria](#9-Condiciones_de_Victoria)
 
