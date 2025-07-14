@@ -44,14 +44,20 @@ El árbol central eléctrico de la plaza del pueblo es reemplazado por uno real 
 
 Personajes:
 
-
+| Dibujo boceto del personaje | Nombre del personaje | Descripción física y de vestimenta | Descripción psicológica y de personalidad | Descripción de los accesorios, poderes y elementos del personaje |
+|:----------:|----------|----------|----------|----------|
+| <img width="32" height="80" alt="image" src="https://github.com/user-attachments/assets/444c2085-e5ee-4530-9763-17754e31bd71" />   | Dulce   | Niña de 16 años, cabello tornasol, rosa, morado y azul lleva dos prendedores blancos en el cabello y se peina con una coleta, ojos azules y grandes, piel clara, en el juego casi siempre saldrá con ropa casual, blusa strapless al ombligo color blanca, pantalón blanco tipo pescador y zapatillas rosas. Sin embargo al ser el personaje principal tendrá diferentes atuendos según el momento del juego, por ejemplo el vestido rosa de gala   | Tierna, curiosa, muy inteligente, noble, mientras se desarrolla el juego va madurando se vuelve mas valiente, mas segura de si misma   | Lleva una mochila donde guarda todos los items del juego, tiene un gato blanco que la acompaña a todos lados   |
+| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/076a4bef-f9f8-4dcd-ba0d-0cfb9db91071" />    | Gato blanco   | Gato mediano color blanco   | Cariñoso, comelón, dormilon, atento, curioso, agil, sigue a Dulce a todos lados   | NA   |
+| Row 3    | Cell 8   | Cell 9   | Cell 2   | Cell 3   |
 
 ## 3. Concept Art
 
 Collage
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4373f6f3-7d6a-4ad1-b59a-0f6a15991089" />
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c4b7b3f5-b6f0-4d33-96bb-ddec88356e69" />
+
 
 Paleta de colores
 
