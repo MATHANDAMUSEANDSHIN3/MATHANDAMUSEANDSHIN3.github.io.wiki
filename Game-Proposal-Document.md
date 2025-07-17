@@ -36,7 +36,7 @@ El único rival a vencer es tu misma mente, la fatiga mental, el autosabotaje y 
 
 Desenlace
 
-Después de resolver el complejo entramado de circuitos que conectan a las computadoras centrales, Dulce modifica la disrtribución de energía para que llegue al pueblo. Ellos en su agradecimiento prometen trabajar los recursos de la forma mas sustentable para que la aldea prospere.
+Después de resolver el complejo entramado de circuitos que conectan a las computadoras centrales, Dulce modifica la distribución de energía para que llegue al pueblo. Ellos en su agradecimiento prometen trabajar los recursos de la forma mas sustentable para que la aldea prospere.
 
 Así aunque hay electricidad, por decisión propia deciden seguir usando velas, arando la tierra a mano con animales eléctricos en lugar de tractores enormes. El pueblo se ha unido, ahora son felices y han encontrado la prosperidad plena.
 
@@ -47,7 +47,7 @@ Personajes:
 | Dibujo boceto del personaje | Nombre del personaje | Descripción física y de vestimenta | Descripción psicológica y de personalidad | Descripción de los accesorios, poderes y elementos del personaje |
 |:----------:|----------|----------|----------|----------|
 | <img width="32" height="80" alt="image" src="https://github.com/user-attachments/assets/444c2085-e5ee-4530-9763-17754e31bd71" />   | Dulce   | Niña de 16 años, cabello tornasol, rosa, morado y azul lleva dos prendedores blancos en el cabello y se peina con una coleta, ojos azules y grandes, piel clara, en el juego casi siempre saldrá con ropa casual, blusa strapless al ombligo color blanca, pantalón blanco tipo pescador y zapatillas rosas. Sin embargo al ser el personaje principal tendrá diferentes atuendos según el momento del juego, por ejemplo el vestido rosa de gala   | Tierna, curiosa, muy inteligente, noble, mientras se desarrolla el juego va madurando se vuelve mas valiente, mas segura de si misma   | Lleva una mochila donde guarda todos los items del juego, tiene un gato blanco que la acompaña a todos lados   |
-| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/076a4bef-f9f8-4dcd-ba0d-0cfb9db91071" />    | Gato blanco   | Gato mediano color blanco   | Cariñoso, comelón, dormilon, atento, curioso, agil, sigue a Dulce a todos lados   | NA   |
+| <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/076a4bef-f9f8-4dcd-ba0d-0cfb9db91071" />    | Gato blanco   | Gato mediano color blanco   | Cariñoso, comelón, dormilón, atento, curioso, ágil, sigue a Dulce a todos lados   | NA   |
 | Row 3    | Cell 8   | Cell 9   | Cell 2   | Cell 3   |
 
 ## 3. Concept Art
