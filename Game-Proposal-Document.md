@@ -65,7 +65,7 @@ La [paleta de color](https://lospec.com/palette-list/alabao-complete) sugerida c
 
 ![image](https://github.com/user-attachments/assets/5319298b-e213-4b17-961e-7ee44890fb9c)
 
-Adicional se consideró una paleta blanco y negro con 6 degradados.
+Adicional se consideró una paleta blanco y negro con 17 degradados y un color transparente.
 
 ![Palette2](https://github.com/user-attachments/assets/ad697f01-d9d2-4462-b8a0-431da7cc46a7)
 
