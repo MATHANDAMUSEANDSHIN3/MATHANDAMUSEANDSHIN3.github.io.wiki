@@ -61,7 +61,7 @@ Collage
 
 Paleta de colores
 
-La [paleta de color](https://lospec.com/palette-list/alabao-rejected-jLmd) sugerida consta de 162 colores dividida en 18 tonalidades de color y 9 ajustes de saturación y brillo.
+La [paleta de color](https://lospec.com/palette-list/alabao-complete) sugerida consta de 162 colores dividida en 18 tonalidades de color y 9 ajustes de saturación y brillo.
 
 ![image](https://github.com/user-attachments/assets/5319298b-e213-4b17-961e-7ee44890fb9c)
 
