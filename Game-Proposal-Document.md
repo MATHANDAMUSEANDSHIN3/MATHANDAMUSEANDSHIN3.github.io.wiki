@@ -67,7 +67,9 @@ La [paleta de color](https://lospec.com/palette-list/alabao-complete) sugerida c
 
 Adicional se consideró una paleta blanco y negro con 17 degradados y un color transparente.
 
-![Palette2](https://github.com/user-attachments/assets/ad697f01-d9d2-4462-b8a0-431da7cc46a7)
+<img width="576" height="320" alt="Gray palette" src="https://github.com/user-attachments/assets/211dd85a-44ef-43d3-ac52-2f32a5b7d001" />
+
+Con esto se logra una paleta con un total 180 colores diferentes
 
 ## 4. Análisis de Mercado
 
