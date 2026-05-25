@@ -69,17 +69,17 @@ No hay golpes, sangre o vidas que perder.
 
 El diseño del juego esta inspirado en el estilo y resolución del SNES, tratando del mismo modo de emular la limitación de colores y formas pixeladas
 
-Chrono trigger
-Final Fantasy I, II, III. IV, V, VI
-Else heart.break ()
-VA-11 HALL-A
+* Chrono trigger
+* Final Fantasy I, II, III. IV, V, VI
+* Else heart.break ()
+* VA-11 HALL-A
 
 El sonido estará inspirado en bandas como
 
-Trending Topics
-The Radio Dept
-El Huervo
-The Avalanches
-Jungle
+* Trending Topics
+* The Radio Dept
+* El Huervo
+* The Avalanches
+* Jungle
 
 
