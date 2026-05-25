@@ -25,7 +25,7 @@ PC
 
 ### 1.3. Introducción
 
-labao es un videojuego tipo Role-Playing game con estilo visual pixel art.
+Alabao es un videojuego tipo Role-Playing game con estilo visual pixel art.
 
 En esta aventura tomas el papel de Dulce, una chica que trata de investigar el origen de la devastación de su pueblo. Para ello tendrás que recorrer el mundo en busca de pistas y resolución de acertijos de programación básica. El juego presenta escenarios en los que la toma de decisiones que tendrán una repercusión en la historia.
 
@@ -70,21 +70,16 @@ No hay golpes, sangre o vidas que perder.
 El diseño del juego esta inspirado en el estilo y resolución del SNES, tratando del mismo modo de emular la limitación de colores y formas pixeladas
 
 Chrono trigger
-
 Final Fantasy I, II, III. IV, V, VI
-
 Else heart.break ()
-
 VA-11 HALL-A
 
 El sonido estará inspirado en bandas como
 
 Trending Topics
-
 The Radio Dept
-
 El Huervo
-
 The Avalanches
+Jungle
 
 
